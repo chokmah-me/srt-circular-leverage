@@ -1,6 +1,6 @@
 {
   "schema": "cd-manuscript-integrity/v1",
-  "manuscript": "dyb-2026k-circular-nw-risk-v2.md",
+  "manuscript": "dyb-2026k-circular-nw-risk-v2.1.md",
   "i1_policy": "strict",
   "results": [
     "results/publication_sweep_summary.json",
@@ -194,6 +194,51 @@
     {
       "id": "basel-reproposal-19pct",
       "value": 19,
+      "source": "empirical-coding"
+    },
+    {
+      "id": "field-octus-datacentre-srt-price-lo-pct",
+      "value": 7,
+      "source": "empirical-coding"
+    },
+    {
+      "id": "field-octus-datacentre-srt-price-hi-pct",
+      "value": 9,
+      "source": "empirical-coding"
+    },
+    {
+      "id": "field-cliffwater-q1-paid-pct",
+      "value": 7,
+      "source": "empirical-coding"
+    },
+    {
+      "id": "field-cliffwater-q1-requested-pct",
+      "value": 14,
+      "source": "empirical-coding"
+    },
+    {
+      "id": "field-cliffwater-q3-requested-pct",
+      "value": 16,
+      "source": "empirical-coding"
+    },
+    {
+      "id": "field-cliffwater-q2-requested-pct",
+      "value": 17,
+      "source": "empirical-coding"
+    },
+    {
+      "id": "field-otic-q3-requested-pct",
+      "value": 39,
+      "source": "empirical-coding"
+    },
+    {
+      "id": "field-wsj-pik-relative-decline-pct",
+      "value": 46,
+      "source": "empirical-coding"
+    },
+    {
+      "id": "field-octus-datacentre-share-pct",
+      "value": 30,
       "source": "empirical-coding"
     }
   ]
