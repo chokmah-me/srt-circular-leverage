@@ -240,6 +240,11 @@
       "id": "field-octus-datacentre-share-pct",
       "value": 30,
       "source": "empirical-coding"
+    },
+    {
+      "id": "lincoln-q3-bad-share-of-pik-pct",
+      "value": 54,
+      "source": "empirical-coding"
     }
   ]
 }

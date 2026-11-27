@@ -89,7 +89,7 @@ figures/                  # generated figures / cockpit CSV
 dyb-2026k-circular-nw-risk-v2.md   # paper (Markdown source)
 dyb-2026k-circular-nw-risk-v2.pdf  # export for Zenodo
 dyb-2026k-circular-nw-risk-v1.md   # v1 source (superseded)
-dyb-2026k-circular-nw-risk-v2.1.md # v2.1 prep (Metric 5 Q3 pending ISDA)
+dyb-2026k-circular-nw-risk-v2.1.md # paper v2.1 (26 November 2026)
 ROBUSTNESS_CHECK_dyb-2026k-v2.md   # companion stress test (not a paper version)
 ZENODO.md                         # concept vs version DOIs + mint packet
 integrity-manifest.json

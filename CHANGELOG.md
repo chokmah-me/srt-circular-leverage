@@ -2,10 +2,11 @@
 
 All notable changes to this companion repository are documented here.
 
-## [Unreleased] — 2026-10-15 — v2.1 prep (pending ISDA Q3)
+## [2.1] — 2026-11-26 — paper v2.1
 
 - Paper v2.1 (`dyb-2026k-circular-nw-risk-v2.1.md` / `.pdf`): empirical refresh only. No simulation re-run; λ_onset, λ*, density and δ results unchanged
-- Cockpit Q3 2026: 3 RED / 1 AMBER / 1 GREEN / 1 PENDING (v2: 5 RED / 1 GREEN at Q2/Q3)
+- Cockpit Q3 2026 FINAL: 3 RED / 2 AMBER / 1 GREEN / 0 PENDING (v2: 5 RED / 1 GREEN at Q2/Q3). Metric 3 eased RED → AMBER on the Q3 bad-PIK print (6.0%, Lincoln LPMI, resolved 2026-11-16); Metric 5 resolved RED on ISDA Q3 ($5.9T, 2.07x the $2.85T median, resolved 2026-11-23)
+- All ten [VERIFY] tags resolved and removed (ship decision pack 2026-11-24; fixes in commit 256e4a1); VERIFY_LOG rows closed (commit ab7d918). Three citations close as incomplete on publisher URL only (FT, Private Equity Wire, Bloomberg Deutsche Bank)
 - New §2.5 field evidence: bank back-leverage tightening, Volta underwriting pullback, gate queues, data-centre SRTs bought by asset owners
 - New §8 limitation: granular reference pools assumed; concentrated data-centre pools violate it
 - `srt_simulation.py`: `COCKPIT_CURRENT` updated to Q3 2026 readings and thresholds; new `COCKPIT_AS_OF`; CSV columns now `current_value`, `threshold`, `as_of` (was `current_value_q1_2026`). Readings are display only and do not enter `lambda_trigger`, `lead_fraction` or rank
@@ -16,7 +17,7 @@ All notable changes to this companion repository are documented here.
 ### Restated (v2 readings changed under v2.1 rules)
 
 - Metric 2 (BDC dispersion), Q2 2026: RED → AMBER. v2 was judged by eye; v2.1 pins the measure (15-name panel, quarter-rebased median daily std) and thresholds (1.25x / 2.0x the 2023-24 median). The old code threshold ("std dev > 15%") is dropped
-- Metric 5 (CDS index volume), Q2 2026: RED → AMBER under the pinned level rule (1.25x / 2.0x the 2023-24 median quarter, ~$2.85T ISDA index notional). Q3 is PENDING until ISDA's Q3 SwapsInfo review (expected mid-November 2026)
+- Metric 5 (CDS index volume), Q2 2026: RED → AMBER under the pinned level rule (1.25x / 2.0x the 2023-24 median quarter, ~$2.85T ISDA index notional). Q3 resolved RED 2026-11-23 ($5.9T)
 - Metric 5, Q1 2026 figure and source replaced: "$4.5T, +69% YoY, record" (Kobeissi Letter, social media) → $7.4T, +39.8% YoY (ISDA SwapsInfo Q1 2026). Reading stays RED
 - Metric 5 text: FINDX no longer described as a real-time price for private credit risk; it traded thinly (IFR, May 2026)
 

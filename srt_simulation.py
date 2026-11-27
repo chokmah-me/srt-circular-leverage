@@ -1230,10 +1230,12 @@ COCKPIT_CURRENT = {
     },
     'pik_ratio': {
         'label':     'PIK ratio in BDC filings (bad PIK)',
-        'value':     'Bad PIK 6.4% of private debt volume (Q1, latest); '
-                     'BDC PIK ~10% of loans; new-loan PIK provisions falling',
-        'source':    'KBRA; Fitch; Boston Fed CPP 26-6 (Aug 2026); SEC EDGAR',
-        'signal':    'RED',
+        'value':     'Bad PIK 6.0% of loans (Q3 2026, Lincoln LPMI), down from '
+                     '6.4% (Q1) and 6.2% (mid-year); PIK usage 10% of loans, '
+                     '54% of PIK loans bad; new-loan PIK provisions falling',
+        'source':    'Lincoln International LPMI (Q3 2026); KBRA; Fitch; '
+                     'Boston Fed CPP 26-6 (Aug 2026); SEC EDGAR',
+        'signal':    'AMBER',
         'threshold': '> 4% bad PIK = late-cycle stress; > 6% = critical',
     },
     'secondary_pricing': {
@@ -1246,10 +1248,10 @@ COCKPIT_CURRENT = {
     },
     'cds_volume': {
         'label':     'CDS index volume (ISDA index credit derivatives)',
-        'value':     'Q2 2026 $5.1T (1.79x 2023-24 median ~$2.85T), after Q1 $7.4T '
-                     '(2.60x). Q3 pending ISDA (mid-Nov). FINDX thin.',
-        'source':    'ISDA SwapsInfo (May, Aug 2026); IFR (May 2026)',
-        'signal':    'PENDING',
+        'value':     'Q3 2026 $5.9T (2.07x 2023-24 median ~$2.85T), after Q2 $5.1T '
+                     '(1.79x) and Q1 $7.4T (2.60x). FINDX thin.',
+        'source':    'ISDA SwapsInfo (May, Aug, Nov 2026); IFR (May 2026)',
+        'signal':    'RED',
         'threshold': 'Quarterly index notional > 1.25x 2023-24 median ($3.6T) '
                      '= AMBER; > 2.0x ($5.7T) = RED',
     },
