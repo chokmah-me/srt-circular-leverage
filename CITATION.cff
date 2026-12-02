@@ -1,14 +1,14 @@
 cff-version: 1.2.0
 message: "If you use this simulation or cite this paper, please use the metadata below."
 title: "Circular Leverage in Bank-NBFI Synthetic Risk Transfer Networks"
-version: "2.0"
-date-released: 2026-08-18
+version: "2.1"
+date-released: 2026-11-26
 license: MIT
 type: software
 repository-code: "https://github.com/chokmah-me/srt-circular-leverage"
 url: "https://doi.org/10.5281/zenodo.19632277"
 abstract: >
-  Preprint v2 and companion simulation. Cite the paper via the preferred-citation
+  Preprint v2.1 and companion simulation. Cite the paper via the preferred-citation
   block (concept DOI = always the latest PDF). Code is MIT; paper text is CC BY 4.0.
 keywords:
   - synthetic risk transfer
@@ -23,6 +23,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.19632277
     description: Paper concept DOI (always latest version)
+  - type: doi
+    value: 10.5281/zenodo.24743943
+    description: Paper v2.1 (26 November 2026)
   - type: doi
     value: 10.5281/zenodo.21995468
     description: Paper v2 (17 August 2026)
@@ -47,8 +50,8 @@ preferred-citation:
       affiliation: Chokmah LLC
       orcid: "https://orcid.org/0000-0002-9040-6914"
   year: 2026
-  month: 8
+  month: 11
   journal: "Zenodo preprint"
-  doi: 10.5281/zenodo.21995468
-  url: "https://doi.org/10.5281/zenodo.21995468"
-  notes: "v2 (17 August 2026). Concept DOI 10.5281/zenodo.19632277 always resolves to the latest version."
+  doi: 10.5281/zenodo.24743943
+  url: "https://doi.org/10.5281/zenodo.24743943"
+  notes: "v2.1 (26 November 2026). Concept DOI 10.5281/zenodo.19632277 always resolves to the latest version."

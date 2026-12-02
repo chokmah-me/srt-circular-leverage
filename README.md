@@ -2,15 +2,15 @@
 
 **Preprint (always latest):** [https://doi.org/10.5281/zenodo.19632277](https://doi.org/10.5281/zenodo.19632277)
 
-**v1 pin:** [10.5281/zenodo.19632278](https://doi.org/10.5281/zenodo.19632278) · **v2 pin:** [10.5281/zenodo.21995468](https://doi.org/10.5281/zenodo.21995468)
+**v2.1 pin:** [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943) · **v2 pin:** [10.5281/zenodo.21995468](https://doi.org/10.5281/zenodo.21995468) · **v1 pin:** [10.5281/zenodo.19632278](https://doi.org/10.5281/zenodo.19632278)
 
 **License:** MIT (code) · CC BY 4.0 (paper)
 
-**Status:** Preprint v2, 17 August 2026 (v1: 17 April 2026)
+**Status:** Preprint v2.1, 26 November 2026 (v2: 17 August 2026; v1: 17 April 2026)
 
 **Claim gate:** `python verify_srt_claims.py` — thin re-run of load-bearing phase-transition claims (~10s). Last verified 2026-08-18 (`status=pass`). See [Quickstart](#quickstart), [Computational claim gate](#computational-claim-gate-thin-mc), and [CHANGELOG.md](CHANGELOG.md).
 
-**Robustness check (companion):** [ROBUSTNESS_CHECK_dyb-2026k-v2.md](ROBUSTNESS_CHECK_dyb-2026k-v2.md) — frozen 22-row stress surface against v2; not a Zenodo version bump.
+**Robustness check (companion):** [ROBUSTNESS_CHECK_dyb-2026k-v2.md](ROBUSTNESS_CHECK_dyb-2026k-v2.md) — frozen 22-row stress surface against v2. [ROBUSTNESS_CHECK_dyb-2026k-v2.1.md](ROBUSTNESS_CHECK_dyb-2026k-v2.1.md) is the v2.1 surface and does not replace the v2 file.
 
 ---
 
@@ -20,7 +20,7 @@ Synthetic Risk Transfers let banks offload credit risk to private funds while ke
 
 We build a directed network model of bank-NBFI SRT relationships and simulate contagion cascades across 1,000 random network realizations per λ value. Main result: cascade risk is not linear in λ. It shows a two-stage transition, first departing from baseline at λ_onset ≈ 0.85–0.95, then jumping sharply at λ* ≈ 0.95. The transition *location* is invariant across network density, investor concentration, shock size, and tranche thickness. What density does control is cascade *magnitude* beyond the threshold, from 0.18 at low density to 0.61 at high density.
 
-We also propose six publicly observable proxy metrics, no Bloomberg required, ranked by sensitivity-weighted ordinal position relative to λ*. As of Q3 2026: three red, one amber, one green, one pending. SOFR-OIS remains green.
+We also propose six publicly observable proxy metrics, no Bloomberg required, ranked by sensitivity-weighted ordinal position relative to λ*. As of Q3 2026: three red, two amber, one green. SOFR-OIS remains green.
 
 ---
 

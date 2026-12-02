@@ -6,8 +6,8 @@ Paper and software are **separate concepts**. Do not merge the PDF and the code 
 |------|--------|-----|--------|
 | Paper **concept** (always latest) | 19632277 | [10.5281/zenodo.19632277](https://doi.org/10.5281/zenodo.19632277) | Live cite for “the paper” |
 | Paper **v1** (17 Apr 2026) | 19632278 | [10.5281/zenodo.19632278](https://doi.org/10.5281/zenodo.19632278) | Superseded pin; keep PDF; add Errata notes |
-| Paper **v2** (18 Aug 2026) | 21995468 | [10.5281/zenodo.21995468](https://doi.org/10.5281/zenodo.21995468) | Current version of 19632278 |
-| Paper **v2.1** (26 Nov 2026) | FIXME | FIXME | Mint pending; fill record and DOI after publish (see v2.1 mint section at the end of this file) |
+| Paper **v2** (18 Aug 2026) | 21995468 | [10.5281/zenodo.21995468](https://doi.org/10.5281/zenodo.21995468) | Superseded by 24743943 |
+| Paper **v2.1** (26 Nov 2026) | 24743943 | [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943) | Current version. Published 2026-12-02 |
 | Software **concept** | 19651936 | [10.5281/zenodo.19651936](https://doi.org/10.5281/zenodo.19651936) | |
 | Software **v1.1** | 19651937 | [10.5281/zenodo.19651937](https://doi.org/10.5281/zenodo.19651937) | Related as `isSupplementedBy` |
 
@@ -112,7 +112,7 @@ Keywords: synthetic risk transfer; circular leverage; network contagion; phase t
 3. Version: `2.1`. Publication date: `2026-11-26`. Resource type: Preprint. License: CC-BY-4.0. Language: English.
 4. Related identifiers: copy the v2.1 list below.
 5. Upload: `dyb-2026k-circular-nw-risk-v2.1.pdf` (primary), `fig1`–`fig7` PNGs, optional `cockpit_metrics.csv`. Do **not** make the v2 PDF the main file.
-6. Publish. Send the new version DOI back so the FIXME row above and `CITATION.cff` / `README.md` can be filled.
+6. Published 2026-12-02 as record [24743943](https://zenodo.org/records/24743943), DOI [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943), under concept 19632277. Description, version `2.1`, date 2026-11-26, CC-BY-4.0, creator, and the nine files are on the public record. The deposit API did not store version notes, additional notes, the method statement, keywords, or related identifiers. The preview image is `fig2_distributions.png`. Do not mint another version to repair that. Paste the blocks below into this record in the Zenodo web form.
 
 ---
 
@@ -146,7 +146,7 @@ Keywords: synthetic risk transfer; circular leverage; network contagion; phase t
 
 ## Additional notes (v2.1 — paste)
 
-<p>Concept DOI (always the latest paper version): <a href="https://doi.org/10.5281/zenodo.19632277">10.5281/zenodo.19632277</a>. Pin this record’s version DOI once minted to cite v2.1 exactly.</p>
+<p>Concept DOI (always the latest paper version): <a href="https://doi.org/10.5281/zenodo.19632277">10.5281/zenodo.19632277</a>. Pin <a href="https://doi.org/10.5281/zenodo.24743943">10.5281/zenodo.24743943</a> to cite v2.1 exactly.</p>
 <p>Code and figures can be reproduced with <code>python srt_simulation.py</code> (publication Monte Carlo) or <code>python verify_srt_claims.py</code> (thin claim gate, seed 42, n=80). The thin gate does not underwrite the 1,000-run tranche comparison.</p>
 
 ---
@@ -174,5 +174,14 @@ Keywords: synthetic risk transfer; circular leverage; network contagion; phase t
 | https://www.bis.org/publ/qtrpdf/r_qt2603c.htm | cites | URL (BIS QR Mar 2026) |
 | https://www.bis.org/bcbs/publ/d607.htm | cites | URL (BCBS d607) |
 | https://www.fsb.org/uploads/P060526.pdf | cites | URL (FSB May 2026) |
+| https://github.com/chokmah-me/srt-circular-leverage/blob/master/ROBUSTNESS_CHECK_dyb-2026k-v2.1.md | isSupplementedBy | URL (v2.1 robustness check) |
 
 Keywords: synthetic risk transfer; circular leverage; network contagion; phase transition; Dragon King; LPPLS; private credit; systemic risk; NBFI; Basel III; Pillar 3; synthetic securitisation; AnaCredit
+
+---
+
+## Paste onto existing records (web form; do not mint again)
+
+**21995468 additional notes**, one line to add: this v2 PDF is unchanged. The current version is [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943) (v2.1, 26 November 2026). Concept DOI [10.5281/zenodo.19632277](https://doi.org/10.5281/zenodo.19632277) still resolves to the latest.
+
+**19632278 errata**, one line to add after the existing current-version sentence: v2.1 (26 November 2026) is [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943). The v1 PDF on this record stays the 17 April 2026 file.
