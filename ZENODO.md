@@ -112,11 +112,13 @@ Keywords: synthetic risk transfer; circular leverage; network contagion; phase t
 3. Version: `2.1`. Publication date: `2026-11-26`. Resource type: Preprint. License: CC-BY-4.0. Language: English.
 4. Related identifiers: copy the v2.1 list below.
 5. Upload: `dyb-2026k-circular-nw-risk-v2.1.pdf` (primary), `fig1`–`fig7` PNGs, optional `cockpit_metrics.csv`. Do **not** make the v2 PDF the main file.
-6. Published 2026-12-02 as record [24743943](https://zenodo.org/records/24743943), DOI [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943), under concept 19632277. Description, version `2.1`, date 2026-11-26, CC-BY-4.0, creator, and the nine files are on the public record. The deposit API did not store version notes, additional notes, the method statement, keywords, or related identifiers. The preview image is `fig2_distributions.png`. Do not mint another version to repair that. Paste the blocks below into this record in the Zenodo web form.
+6. Published 2026-12-02 as record [24743943](https://zenodo.org/records/24743943), DOI [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943), under concept 19632277. Edited in place the same day: description now opens with a TL;DR and names Figure 1; notes hold the five audience readings plus the version notes; method holds the AI statement; keywords and the related identifiers are on the record. File preview is `fig1_phase_transition.png`. The record thumbnail URL still points at `fig2_distributions.png`. Do not mint another version.
 
 ---
 
-## Description (v2.1 — paste into Zenodo)
+## Description (v2.1 — on the record)
+
+<p><strong>TL;DR.</strong> When a bank funds the fund that buys its synthetic risk transfer protection, the capital relief is partly self-funded. That fraction is λ. Across 1,000 random bank–NBFI networks at each λ, cascade size leaves its baseline near 0.85–0.95 and jumps at λ* ≈ 0.95. The location of that cliff does not move when density, investor concentration, shock size, or tranche thickness change. Density changes how large the cascade is once λ is high (0.18 to 0.61 in the tested range). Transaction-level ECB data put market-wide self-funding near 26 percent. That is an average, and per-bank tails are still unreported. As of Q3 2026, six public proxies read three red, two amber, and one green. Figure 1 is the result: mean cascade size against λ, with the two-stage window marked. Figure 7, new in v2.1, is the Metric 2 dispersion sparkline through Q3 2026.</p>
 
 <p>Synthetic Risk Transfers (SRTs) let banks shed credit risk to non-bank financial intermediaries (NBFIs) while keeping the underlying loans on their balance sheets. A structural vulnerability arises when the same banks extend credit lines to the funds that buy their SRT protection, creating a circular leverage loop in which the capital relief is partly self-funded. We formalize this loop as a single parameter, λ, the fraction of total SRT protection weight financed by the originating bank or its affiliates.</p>
 
@@ -127,6 +129,8 @@ Keywords: synthetic risk transfer; circular leverage; network contagion; phase t
 <p>Six public proxy metrics are ranked by sensitivity-weighted ordinal position relative to λ*. As of Q3 2026, three of six read red, two amber, and one green; SOFR–OIS remains green, consistent with its role as a lagging indicator. v2.1 pins numeric status rules for the BDC dispersion and CDS index metrics, and restates both Q2 2026 readings from red to amber under those rules. One number, λ, would let supervisors place banks on the phase diagram. It is already known to each originating bank and is not reported.</p>
 
 <p>This version includes the v2.1 paper PDF, seven figures, and a cockpit CSV. Simulation code is a separate MIT-licensed deposit (10.5281/zenodo.19651937) and <a href="https://github.com/chokmah-me/srt-circular-leverage">github.com/chokmah-me/srt-circular-leverage</a>.</p>
+
+<p><strong>Figures.</strong> Figure 1, the preview image, is the two-stage cascade transition (mean cascade size against λ). Figure 2 compares the Dragon King tail with a power-law tail. Figure 3 is investor-concentration sensitivity. Figure 4 is a synthetic LPPLS illustration, labeled synthetic. Figure 5 is network-density sensitivity. Figure 6 compares tranche thickness δ = 0.08 with the empirical median δ = 0.15. Figure 7, added in v2.1, is the Metric 2 BDC-dispersion sparkline through Q3 2026.</p>
 
 ---
 
@@ -144,7 +148,9 @@ Keywords: synthetic risk transfer; circular leverage; network contagion; phase t
 
 ---
 
-## Additional notes (v2.1 — paste)
+## Additional notes (v2.1 — on the record)
+
+The Zenodo notes field is the five audience readings from the paper (expert, practitioner, general public, skeptic, decision-maker) plus the version notes below. The method field is the AI utilization statement, and it also carries the concept and version DOIs.
 
 <p>Concept DOI (always the latest paper version): <a href="https://doi.org/10.5281/zenodo.19632277">10.5281/zenodo.19632277</a>. Pin <a href="https://doi.org/10.5281/zenodo.24743943">10.5281/zenodo.24743943</a> to cite v2.1 exactly.</p>
 <p>Code and figures can be reproduced with <code>python srt_simulation.py</code> (publication Monte Carlo) or <code>python verify_srt_claims.py</code> (thin claim gate, seed 42, n=80). The thin gate does not underwrite the 1,000-run tranche comparison.</p>
