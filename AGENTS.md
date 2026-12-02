@@ -16,7 +16,7 @@ Python 3.10+. No API keys. Gate evidence in `results/`; figures in `figures/`.
 
 ## Work rules
 
-- Branch `v2.1` is the working paper draft; `master` is published v2. Do not merge `v2.1` without the user's word.
+- Manuscript v2.1 is on `master`. The Zenodo version pin is still v2 (`21995468`) until the v2.1 record is published.
 - `[VERIFY]` tags in the draft are open items, not decoration; do not silently resolve them.
 - `verify_srt_claims.py` is thin MC (see `claim-manifest.json`). It is not the 1000-run publication sweep.
 
@@ -24,5 +24,6 @@ Python 3.10+. No API keys. Gate evidence in `results/`; figures in `figures/`.
 
 - `README.md` — quickstart, DOI, cockpit metrics
 - `claim-manifest.json` — executable claim
-- `ROBUSTNESS_CHECK_dyb-2026k-v2.md` — frozen stress surface
+- `ROBUSTNESS_CHECK_dyb-2026k-v2.md` — frozen v2 stress surface
+- `ROBUSTNESS_CHECK_dyb-2026k-v2.1.md` — v2.1 stress surface; does not replace the v2 file
 - `CITATION.cff` / `ZENODO.md` — cite / DOI map
