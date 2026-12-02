@@ -1,17 +1,17 @@
 {
   "schema": "cd-manuscript-integrity/v1",
   "ok": true,
-  "status_line": "circular-networks-SRT-networks \u2014 limited (I1 limited; I3 pass (6 resolved, 0 unresolved))",
+  "status_line": "srt-circular-leverage \u2014 limited (I1 limited; I3 offline)",
   "unbound_result_claims": [],
   "unbound_buckets": {},
   "status": "limited",
-  "project": "circular-networks-SRT-networks",
-  "manuscript": "dyb-2026k-circular-nw-risk-v2.md",
+  "project": "srt-circular-leverage",
+  "manuscript": "dyb-2026k-circular-nw-risk-v2.1.md",
   "bibliography": null,
   "manifest": "integrity-manifest.json",
   "companions": [],
-  "online": true,
-  "timestamp_utc": "2026-08-18T08:14:44Z",
+  "online": false,
+  "timestamp_utc": "2026-11-27T00:33:18Z",
   "citations": [
     {
       "kind": "doi",
@@ -70,6 +70,18 @@
     {
       "kind": "author_year",
       "token": "May 2026",
+      "needs_bib_key": false,
+      "identifier": null
+    },
+    {
+      "kind": "author_year",
+      "token": "ESRB 2025",
+      "needs_bib_key": false,
+      "identifier": null
+    },
+    {
+      "kind": "author_year",
+      "token": "Octus 2026",
       "needs_bib_key": false,
       "identifier": null
     },
@@ -134,13 +146,13 @@
       "identifier": null
     }
   ],
-  "result_claim_count": 56,
+  "result_claim_count": 74,
   "bib_keys": [],
   "numbered_refs": [],
   "checks": {
     "I1": "limited",
     "I2": "limited",
-    "I3": "pass",
+    "I3": "offline",
     "I4": "limited",
     "I5": "warn"
   },
@@ -168,6 +180,18 @@
       "severity": "warn",
       "code": "author_year_unindexed",
       "detail": "May 2026 not matched in References/.bib (inline Chokmah cite; not a fail)"
+    },
+    {
+      "check": "I3",
+      "severity": "warn",
+      "code": "author_year_unindexed",
+      "detail": "ESRB 2025 not matched in References/.bib (inline Chokmah cite; not a fail)"
+    },
+    {
+      "check": "I3",
+      "severity": "warn",
+      "code": "author_year_unindexed",
+      "detail": "Octus 2026 not matched in References/.bib (inline Chokmah cite; not a fail)"
     },
     {
       "check": "I3",
@@ -228,42 +252,6 @@
       "severity": "warn",
       "code": "author_year_unindexed",
       "detail": "FSB 2026 not matched in References/.bib (inline Chokmah cite; not a fail)"
-    },
-    {
-      "check": "I3",
-      "severity": "info",
-      "code": "resolved",
-      "detail": "10.1016/j.physa.2013.04.012 via crossref-doi"
-    },
-    {
-      "check": "I3",
-      "severity": "info",
-      "code": "resolved",
-      "detail": "10.5089/9798229027748.001 via crossref-doi"
-    },
-    {
-      "check": "I3",
-      "severity": "info",
-      "code": "resolved",
-      "detail": "10.5089/9798229039208.001 via crossref-doi"
-    },
-    {
-      "check": "I3",
-      "severity": "info",
-      "code": "resolved",
-      "detail": "10.1515/9781400829552 via crossref-doi"
-    },
-    {
-      "check": "I3",
-      "severity": "info",
-      "code": "resolved",
-      "detail": "10.1140/epjst/e2012-01559-5 via crossref-doi"
-    },
-    {
-      "check": "I3",
-      "severity": "info",
-      "code": "resolved",
-      "detail": "10.1140/epjb/e2015-50019-9 via crossref-doi"
     },
     {
       "check": "I1",
@@ -398,6 +386,66 @@
       "detail": "basel-reproposal-19pct=19.0 is empirical-coding; no file to re-read"
     },
     {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "field-octus-datacentre-srt-price-lo-pct=7.0 is empirical-coding; no file to re-read"
+    },
+    {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "field-octus-datacentre-srt-price-hi-pct=9.0 is empirical-coding; no file to re-read"
+    },
+    {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "field-cliffwater-q1-paid-pct=7.0 is empirical-coding; no file to re-read"
+    },
+    {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "field-cliffwater-q1-requested-pct=14.0 is empirical-coding; no file to re-read"
+    },
+    {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "field-cliffwater-q3-requested-pct=16.0 is empirical-coding; no file to re-read"
+    },
+    {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "field-cliffwater-q2-requested-pct=17.0 is empirical-coding; no file to re-read"
+    },
+    {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "field-otic-q3-requested-pct=39.0 is empirical-coding; no file to re-read"
+    },
+    {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "field-wsj-pik-relative-decline-pct=46.0 is empirical-coding; no file to re-read"
+    },
+    {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "field-octus-datacentre-share-pct=30.0 is empirical-coding; no file to re-read"
+    },
+    {
+      "check": "I1",
+      "severity": "limited",
+      "code": "empirical_unbound_artifact",
+      "detail": "lincoln-q3-bad-share-of-pik-pct=54.0 is empirical-coding; no file to re-read"
+    },
+    {
       "check": "I2",
       "severity": "limited",
       "code": "protocol_needs_judgment",
@@ -407,7 +455,7 @@
       "check": "I4",
       "severity": "limited",
       "code": "named_artifacts_present",
-      "detail": "named files exist: ['srt_simulation.py', 'figures/cockpit_metrics.csv']; auditor still judges algorithm class"
+      "detail": "named files exist: ['bdc_dispersion.py', 'srt_simulation.py', 'figures/cockpit_metrics.csv']; auditor still judges algorithm class"
     },
     {
       "check": "I5",

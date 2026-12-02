@@ -1,6 +1,6 @@
-# Unbound result-claims — circular-networks-SRT-networks
+# Unbound result-claims — srt-circular-leverage
 
-circular-networks-SRT-networks — limited (I1 limited; I3 pass (6 resolved, 0 unresolved))
+srt-circular-leverage — limited (I1 limited; I3 offline)
 
 Buckets: {}
 

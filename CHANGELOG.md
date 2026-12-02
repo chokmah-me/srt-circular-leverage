@@ -2,6 +2,30 @@
 
 All notable changes to this companion repository are documented here.
 
+## [2.1] — 2026-11-26 — paper v2.1
+
+- Paper v2.1 (`dyb-2026k-circular-nw-risk-v2.1.md` / `.pdf`): empirical refresh only. No simulation re-run; λ_onset, λ*, density and δ results unchanged
+- Cockpit Q3 2026 FINAL: 3 RED / 2 AMBER / 1 GREEN / 0 PENDING (v2: 5 RED / 1 GREEN at Q2/Q3). Metric 3 eased RED → AMBER on the Q3 bad-PIK print (6.0%, Lincoln LPMI, resolved 2026-11-16); Metric 5 resolved RED on ISDA Q3 ($5.9T, 2.07x the $2.85T median, resolved 2026-11-23)
+- All ten [VERIFY] tags resolved and removed (ship decision pack 2026-11-24; fixes in commit 256e4a1); VERIFY_LOG rows closed (commit ab7d918). Three citations close as incomplete on publisher URL only (FT, Private Equity Wire, Bloomberg Deutsche Bank)
+- New §2.5 field evidence: bank back-leverage tightening, Volta underwriting pullback, gate queues, data-centre SRTs bought by asset owners
+- New §8 limitation: granular reference pools assumed; concentrated data-centre pools violate it
+- `srt_simulation.py`: `COCKPIT_CURRENT` updated to Q3 2026 readings and thresholds; new `COCKPIT_AS_OF`; CSV columns now `current_value`, `threshold`, `as_of` (was `current_value_q1_2026`). Readings are display only and do not enter `lambda_trigger`, `lead_fraction` or rank
+- Added `bdc_dispersion.py` (Metric 2) and `results/metric2_bdc_dispersion.csv`; market deps in `requirements-market.txt`, kept out of `requirements.txt` and out of `verify_srt_claims.py`
+- Added Figure 7 (`plot_metric2_sparkline.py`): Metric 2 sparkline through Q3 2026, 1.25x / 2.0x reference lines. Simulation Figures 1-6 unchanged
+- Alignment pass: Metric 5 red line frozen at $5.7T (2.0 × $2.85T), matching paper and VERIFY_LOG; patch $5.8T dropped. §6 no longer says metrics update monthly. Metric 6 30/50 bp lines labeled as companion tripwire, not the Q3 rule. `bdc_dispersion.py` drops the in-progress quarter instead of writing a Q4-partial row dated 2026-12-31
+
+### Restated (v2 readings changed under v2.1 rules)
+
+- Metric 2 (BDC dispersion), Q2 2026: RED → AMBER. v2 was judged by eye; v2.1 pins the measure (15-name panel, quarter-rebased median daily std) and thresholds (1.25x / 2.0x the 2023-24 median). The old code threshold ("std dev > 15%") is dropped
+- Metric 5 (CDS index volume), Q2 2026: RED → AMBER under the pinned level rule (1.25x / 2.0x the 2023-24 median quarter, ~$2.85T ISDA index notional). Q3 resolved RED 2026-11-23 ($5.9T)
+- Metric 5, Q1 2026 figure and source replaced: "$4.5T, +69% YoY, record" (Kobeissi Letter, social media) → $7.4T, +39.8% YoY (ISDA SwapsInfo Q1 2026). Reading stays RED
+- Metric 5 text: FINDX no longer described as a real-time price for private credit risk; it traded thinly (IFR, May 2026)
+
+### Not adopted (failed verification)
+
+- Moody's downgrade of major US banks (28 Sep 2026): aggregator only
+- Tradeweb credit derivatives ADV as a Metric 5 input: single venue, rose while market-wide ISDA volume fell in Q2
+
 ## [Unreleased] — 2026-10-15 — Figure 1 axis labels (repo-only)
 
 - Kept Figure 1 λ_onset / λ* labels fully inside the axes (`srt_simulation.py` + regenerated PNG/PDF)
