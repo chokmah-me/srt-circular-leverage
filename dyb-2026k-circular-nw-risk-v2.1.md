@@ -1,5 +1,7 @@
 <p class="hebrew-epigraph" dir="rtl" lang="he">אִם יִרְצֶה הַשֵּׁם</p>
 
+<p class="hebrew-date" dir="rtl" lang="he">ט״ז כִּסְלֵו תשפ״ז</p>
+
 # Circular Leverage in Bank-NBFI Synthetic Risk Transfer Networks
 
 **Daniyel Yaacov Bilar**, Chokmah LLC, chokmah-dyb@pm.me ORCID: [0000-0002-9040-6914](https://orcid.org/0000-0002-9040-6914)
