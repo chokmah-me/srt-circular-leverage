@@ -14,7 +14,7 @@ All notable changes to this companion repository are documented here.
 - Added Figure 7 (`plot_metric2_sparkline.py`): Metric 2 sparkline through Q3 2026, 1.25x / 2.0x reference lines. Simulation Figures 1-6 unchanged
 - Alignment pass: Metric 5 red line frozen at $5.7T (2.0 × $2.85T), matching paper and VERIFY_LOG; patch $5.8T dropped. §6 no longer says metrics update monthly. Metric 6 30/50 bp lines labeled as companion tripwire, not the Q3 rule. `bdc_dispersion.py` drops the in-progress quarter instead of writing a Q4-partial row dated 2026-12-31
 - Title page: Hebrew date for 26 November 2026 (16 Kislev 5787). Companion stress test: `ROBUSTNESS_CHECK_dyb-2026k-v2.1.md` (does not replace the frozen v2 surface). Figure 7 redrawn from the saved Metric 2 CSV; Figures 1–6 not regenerated
-- Zenodo paper version [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943) (record 24743943), published 2026-12-02. Concept unchanged: `10.5281/zenodo.19632277`. Version notes, method statement, keywords, and related identifiers were not stored by the deposit API
+- Zenodo paper version [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943) (record 24743943), published 2026-12-02. Concept unchanged: `10.5281/zenodo.19632277`. Version notes, method statement, keywords, and related identifiers are on the published record (public revision 8, 2026-12-02). File preview and thumbnail are `fig1_phase_transition.png`.
 
 ### Restated (v2 readings changed under v2.1 rules)
 

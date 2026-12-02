@@ -112,7 +112,7 @@ Keywords: synthetic risk transfer; circular leverage; network contagion; phase t
 3. Version: `2.1`. Publication date: `2026-11-26`. Resource type: Preprint. License: CC-BY-4.0. Language: English.
 4. Related identifiers: copy the v2.1 list below.
 5. Upload: `dyb-2026k-circular-nw-risk-v2.1.pdf` (primary), `fig1`–`fig7` PNGs, optional `cockpit_metrics.csv`. Do **not** make the v2 PDF the main file.
-6. Published 2026-12-02 as record [24743943](https://zenodo.org/records/24743943), DOI [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943), under concept 19632277. The hand-edits in the v2.1 blocks below are the canonical text, and this file matches them. File preview is `fig1_phase_transition.png`. The record thumbnail URL still points at `fig2_distributions.png`. A trailing empty `<div>&nbsp;</div>` on the live description, notes, and method is an editor leftover: do not treat it as prose, and do not strip it if copying the live HTML back. Do not mint another version.
+6. Published 2026-12-02 as record [24743943](https://zenodo.org/records/24743943), DOI [10.5281/zenodo.24743943](https://doi.org/10.5281/zenodo.24743943), under concept 19632277. The hand-edits in the v2.1 blocks below are the canonical text, and this file matches them. File preview is `fig1_phase_transition.png`. The record thumbnail URL is also `fig1_phase_transition.png`. A trailing empty `<div>&nbsp;</div>` on the live description, notes, and method is an editor leftover: do not treat it as prose, and do not strip it if copying the live HTML back. Do not mint another version.
 
 ---
 
