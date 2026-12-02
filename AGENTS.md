@@ -16,7 +16,7 @@ Python 3.10+. No API keys. Gate evidence in `results/`; figures in `figures/`.
 
 ## Work rules
 
-- Manuscript v2.1 is on `master`. The Zenodo version pin is still v2 (`21995468`) until the v2.1 record is published.
+- Manuscript v2.1 is on `master` and on `v2.1`. Zenodo version pin is v2.1 (`24743943`); concept remains `19632277`. Do not mint another paper version to repair missing notes.
 - `[VERIFY]` tags in the draft are open items, not decoration; do not silently resolve them.
 - `verify_srt_claims.py` is thin MC (see `claim-manifest.json`). It is not the 1000-run publication sweep.
 
