@@ -1,0 +1,153 @@
+{
+  "schema": "cd-manuscript-integrity/v1",
+  "ok": false,
+  "status_line": "circular-networks-SRT-networks \u2014 fail (I1 fail unbound 1; I3 pass (2 resolved, 0 unresolved))",
+  "unbound_result_claims": [
+    {
+      "value": 0.26,
+      "token": "0.26",
+      "context": "by total protection notional. ECB transaction data put the euro-area market average near 0.26, and show banks are 57 to 66 percent more likely to sell SRTs to investors they also lend",
+      "suggested_id": "by-total-protection-notional-ecb-tra-0.26",
+      "in_table": false,
+      "bucket": "other"
+    }
+  ],
+  "unbound_buckets": {
+    "other": 1
+  },
+  "status": "fail",
+  "project": "circular-networks-SRT-networks",
+  "manuscript": "BRIEF_srt-five-checks_DRAFT_v1.md",
+  "bibliography": null,
+  "manifest": "integrity-manifest.json",
+  "companions": [],
+  "online": true,
+  "timestamp_utc": "2026-12-08T19:31:31Z",
+  "citations": [
+    {
+      "kind": "numbered",
+      "token": "5",
+      "needs_bib_key": false,
+      "identifier": "10.5281/zenodo.24743943"
+    },
+    {
+      "kind": "numbered",
+      "token": "6",
+      "needs_bib_key": false,
+      "identifier": "10.5281/zenodo.19651937"
+    },
+    {
+      "kind": "numbered",
+      "token": "1",
+      "needs_bib_key": false,
+      "identifier": null
+    },
+    {
+      "kind": "numbered",
+      "token": "2",
+      "needs_bib_key": false,
+      "identifier": null
+    },
+    {
+      "kind": "numbered",
+      "token": "3",
+      "needs_bib_key": false,
+      "identifier": null
+    },
+    {
+      "kind": "numbered",
+      "token": "4",
+      "needs_bib_key": false,
+      "identifier": null
+    },
+    {
+      "kind": "numbered",
+      "token": "7",
+      "needs_bib_key": false,
+      "identifier": null
+    },
+    {
+      "kind": "numbered",
+      "token": "8",
+      "needs_bib_key": false,
+      "identifier": null
+    },
+    {
+      "kind": "zenodo",
+      "token": "24743943",
+      "needs_bib_key": false,
+      "identifier": "10.5281/zenodo.24743943"
+    },
+    {
+      "kind": "zenodo",
+      "token": "19651937",
+      "needs_bib_key": false,
+      "identifier": "10.5281/zenodo.19651937"
+    },
+    {
+      "kind": "doi",
+      "token": "10.5281/zenodo.24743943",
+      "needs_bib_key": false,
+      "identifier": "10.5281/zenodo.24743943"
+    },
+    {
+      "kind": "doi",
+      "token": "10.5281/zenodo.19651937",
+      "needs_bib_key": false,
+      "identifier": "10.5281/zenodo.19651937"
+    }
+  ],
+  "result_claim_count": 1,
+  "bib_keys": [],
+  "numbered_refs": [
+    "1",
+    "2",
+    "3",
+    "4",
+    "5",
+    "6",
+    "7",
+    "8"
+  ],
+  "checks": {
+    "I1": "fail",
+    "I2": "n/a",
+    "I3": "pass",
+    "I4": "limited",
+    "I5": "warn"
+  },
+  "findings": [
+    {
+      "check": "I3",
+      "severity": "info",
+      "code": "resolved",
+      "detail": "10.5281/zenodo.24743943 via zenodo"
+    },
+    {
+      "check": "I3",
+      "severity": "info",
+      "code": "resolved",
+      "detail": "10.5281/zenodo.19651937 via zenodo"
+    },
+    {
+      "check": "I1",
+      "severity": "fail",
+      "code": "unbound_result_claim",
+      "detail": "1 unbound (other=1)"
+    },
+    {
+      "check": "I4",
+      "severity": "limited",
+      "code": "named_artifacts_present",
+      "detail": "named files exist: ['verify_flag_order.py']; auditor still judges algorithm class"
+    },
+    {
+      "check": "I5",
+      "severity": "warn",
+      "code": "overclaim_lexicon",
+      "detail": "flagged phrasing (not a fail): ['First', 'first']"
+    }
+  ],
+  "errors": [],
+  "evidence": "results/integrity_audit.json"
+}

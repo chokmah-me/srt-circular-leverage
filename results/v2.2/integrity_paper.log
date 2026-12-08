@@ -1,0 +1,24 @@
+circular-networks-SRT-networks — fail (I1 fail unbound 72; I3 pass (6 resolved, 0 unresolved))
+  [warn] I3 author_year_unindexed: April 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: Osberghaus and Schepens 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: March 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: May 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: ESRB 2025 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: Octus 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: Taleb 2007 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: Sornette and Ouillon 2012 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: Wosnitza and Sornette 2015 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: August 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: Machado 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: BCBS 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: Schepens 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: BIS 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: IMF 2025 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [warn] I3 author_year_unindexed: FSB 2026 not matched in References/.bib (inline Chokmah cite; not a fail)
+  [fail] I1 unbound_result_claim: 72 unbound (other=61, table_cell=11)
+  [limited] I2 protocol_needs_judgment: proof/verify language present; auditor must confirm the matching gate
+  [limited] I4 named_artifacts_present: named files exist: ['bdc_dispersion.py', 'srt_simulation.py', 'figures/cockpit_metrics.csv']; auditor still judges algorithm class
+  [warn] I5 overclaim_lexicon: flagged phrasing (not a fail): ['First', 'first']
+evidence: results/integrity_audit.json
+brief: results/integrity_brief.md
+citations_seen=22

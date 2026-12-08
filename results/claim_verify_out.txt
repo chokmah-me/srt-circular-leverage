@@ -2,10 +2,10 @@ computational-claim-gate verify  ok=True
 schema: cd-claim-gate/v1
 project: C:\Users\Elke Shayna\Documents\00Dev\circular-networks-SRT-networks
 manifest: C:\Users\Elke Shayna\Documents\00Dev\circular-networks-SRT-networks\claim-manifest.json
-timestamp: 2026-08-18T01:37:27.853458+00:00
-claims: 1
+timestamp: 2026-12-08T19:31:18.505494+00:00
+claims: 3
 
-## claim srt-phase-transition  ok=True  exit=0  ms=6415
+## claim srt-phase-transition  ok=True  exit=0  ms=6080
 cmd: ['python', 'verify_srt_claims.py']
 --- log tail ---
 verify_srt_claims.py — computational claim gate (thin MC)
@@ -18,7 +18,7 @@ OK:   structure λ_target=0.50 actual=0.505 cascade=0.1667
 OK:   structure λ_target=0.95 actual=0.956 cascade=0.2667
 OK:   structure λ_target=1.00 actual=1.000 cascade=0.2000
 
-[phase] seed=42 n_runs=80 shock=0.05 elapsed=2.7s
+[phase] seed=42 n_runs=80 shock=0.05 elapsed=2.6s
 [phase] λ_onset=0.90  λ*=0.95  μ(0)=0.0850  μ(1)=0.3129  max_jump=0.1262  early_max_jump=0.0104
 OK:   λ_onset=0.90 in [0.75, 0.95]
 OK:   λ*=0.95 in [0.9, 1.0]
@@ -28,3 +28,35 @@ OK:   max_jump/early_max=12.120 ≥ 4.0
 
 wrote C:\Users\Elke Shayna\Documents\00Dev\circular-networks-SRT-networks\results\srt_claim_verify.json
 ALL CHECKS PASSED
+
+## claim brief-flag-order  ok=True  exit=0  ms=17872
+cmd: ['python', 'verify_flag_order.py']
+--- log tail ---
+[largest] onset=0.90 star=0.95 mu0=0.0850 mu1=0.3129
+[random] onset=0.65 star=0.85 mu0=0.0929 mu1=0.2721
+[perfund] onset=0.25 star=0.60 mu0=0.0896 mu1=0.3013
+[smallest] onset=0.05 star=0.00 mu0=0.0850 mu1=0.3129
+[bound] orders with onset <= 0.30: ['perfund', 'smallest']
+
+## claim v2.2-assignment-rule  ok=True  exit=0  ms=366185
+cmd: ['python', 'verify_sweep_n1000.py']
+--- log tail ---
+[largest] onset=0.90 star=0.95 mu0=0.0896 mu1=0.2943
+[random] onset=0.60 star=0.95 mu0=0.0909 mu1=0.2898
+[perfund] onset=0.35 star=0.95 mu0=0.0926 mu1=0.2912
+[smallest] onset=0.05 star=0.00 mu0=0.0896 mu1=0.2943
+[bound] orders with onset <= 0.30: ['smallest']
+[largest] onset=0.95 star=0.95 mu0=0.0903 mu1=0.2921
+[random] onset=0.60 star=0.95 mu0=0.0928 mu1=0.2973
+[perfund] onset=0.30 star=0.45 mu0=0.0938 mu1=0.2908
+[smallest] onset=0.10 star=0.00 mu0=0.0903 mu1=0.2921
+[bound] orders with onset <= 0.30: ['smallest']
+[largest] onset=0.95 star=0.95 mu0=0.0903 mu1=0.2931
+[random] onset=0.60 star=0.90 mu0=0.0903 mu1=0.2887
+[perfund] onset=0.30 star=0.80 mu0=0.0907 mu1=0.2865
+[smallest] onset=0.10 star=0.00 mu0=0.0903 mu1=0.2931
+[bound] orders with onset <= 0.30: ['smallest']
+all 24 values match
+FAIL: perfund: onset 0.35 outside (0.15, 0.35)
+FAIL: largest: onset 0.95 outside (0.8, 0.95)
+FAIL: largest: onset 0.95 outside (0.8, 0.95)

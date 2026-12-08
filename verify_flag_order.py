@@ -8,7 +8,7 @@ nonlinear (mu(1) well above mu(0)).
 Re-flags networks built by srt_simulation.build_network; cascade engine unchanged.
 Seeded; exit 0 iff all bands hold. Prints why each check fails.
 """
-import sys, json, time
+import sys, json, time, argparse
 from pathlib import Path
 import numpy as np
 import srt_simulation as s
@@ -58,6 +58,14 @@ def sweep(order, rng):
     return mu, sd
 
 def main():
+    global SEED, N_RUNS
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--n-runs", type=int, default=N_RUNS)
+    ap.add_argument("--seed", type=int, default=SEED)
+    ap.add_argument("--out", default="results/flag_order_verify.json")
+    ap.add_argument("--report-only", action="store_true", help="write results, skip band asserts (for paper sweeps)")
+    a = ap.parse_args()
+    SEED, N_RUNS = a.seed, a.n_runs
     out, bad = {"seed": SEED, "n_runs": N_RUNS, "orders": {}}, []
     for order, (ob, sb) in BANDS.items():
         rng = np.random.default_rng(SEED)
@@ -80,9 +88,12 @@ def main():
     out["orders_with_onset_le_0.30"] = low
     print(f"[bound] orders with onset <= 0.30: {low}")
     Path("results").mkdir(exist_ok=True)
-    Path("results/flag_order_verify.json").write_text(json.dumps(out, indent=2))
+    Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+    Path(a.out).write_text(json.dumps(out, indent=2))
     for m in bad:
         print("FAIL:", m, file=sys.stderr)
+    if a.report_only:
+        sys.exit(0)
     sys.exit(1 if bad else 0)
 
 if __name__ == "__main__":

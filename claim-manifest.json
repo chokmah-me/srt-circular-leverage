@@ -18,6 +18,15 @@
         "verify_flag_order.py"
       ],
       "timeout_sec": 1800
+    },
+    {
+      "id": "v2.2-assignment-rule",
+      "description": "Paper v2.2 Sec. 5.7 Table 3 and BRIEF Sec. 3: n_runs=1000, seeds 42/123/2026; onset largest 0.90-0.95, random 0.60, whole-fund 0.30-0.35, smallest 0.05-0.10. Reruns all three seeds and compares to results/flag_order_sweep_n1000.json.",
+      "command": [
+        "python",
+        "verify_sweep_n1000.py"
+      ],
+      "timeout_sec": 3600
     }
   ]
 }
