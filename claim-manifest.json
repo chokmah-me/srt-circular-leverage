@@ -4,8 +4,20 @@
     {
       "id": "srt-phase-transition",
       "description": "Thin Monte Carlo: λ_onset/λ* location, two-stage order, nonlinear jump (seed 42, n_runs=80). Not the publication 1000-run sweep.",
-      "command": ["python", "verify_srt_claims.py"],
+      "command": [
+        "python",
+        "verify_srt_claims.py"
+      ],
       "timeout_sec": 600
+    },
+    {
+      "id": "brief-flag-order",
+      "description": "BRIEF_srt-five-checks_DRAFT_v1 Sec. 3: onset moves with self-funded flag order (seed 42, n_runs=80): largest-first 0.90 (cliff 0.95), random 0.65, per-fund 0.25, smallest-first 0.05; nonlinear in each. Thin MC, not the 1000-run sweep.",
+      "command": [
+        "python",
+        "verify_flag_order.py"
+      ],
+      "timeout_sec": 1800
     }
   ]
 }

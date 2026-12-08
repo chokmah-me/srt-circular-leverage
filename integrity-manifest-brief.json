@@ -1,0 +1,14 @@
+{
+  "schema": "cd-manuscript-integrity/v1",
+  "manuscript": "BRIEF_srt-five-checks_DRAFT_v1.md",
+  "i1_policy": "strict",
+  "results": ["results/flag_order_verify.json", "results/srt_claim_verify.json"],
+  "claimed_numbers": [
+    {"id": "onset-largest", "value": 0.90, "source_path": "results/flag_order_verify.json", "source_key": "orders.largest.onset"},
+    {"id": "star-largest", "value": 0.95, "source_path": "results/flag_order_verify.json", "source_key": "orders.largest.star"},
+    {"id": "onset-random", "value": 0.65, "source_path": "results/flag_order_verify.json", "source_key": "orders.random.onset"},
+    {"id": "onset-perfund", "value": 0.25, "source_path": "results/flag_order_verify.json", "source_key": "orders.perfund.onset"},
+    {"id": "onset-smallest", "value": 0.05, "source_path": "results/flag_order_verify.json", "source_key": "orders.smallest.onset"},
+    {"id": "thin-mc-runs", "value": 80, "source_path": "results/flag_order_verify.json", "source_key": "n_runs"}
+  ]
+}
