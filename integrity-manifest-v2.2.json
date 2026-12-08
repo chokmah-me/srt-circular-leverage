@@ -1,0 +1,130 @@
+{
+  "schema": "cd-manuscript-integrity/v1",
+  "manuscript": "dyb-2026k-circular-nw-risk-v2.2.md",
+  "i1_policy": "strict",
+  "results": [
+    "results/flag_order_sweep_n1000.json"
+  ],
+  "claimed_numbers": [
+    {
+      "id": "onset-largest-min",
+      "value": 0.9,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.largest.onset_min"
+    },
+    {
+      "id": "onset-largest-max",
+      "value": 0.95,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.largest.onset_max"
+    },
+    {
+      "id": "onset-random",
+      "value": 0.6,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.random.onset_min"
+    },
+    {
+      "id": "onset-perfund-min",
+      "value": 0.3,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.perfund.onset_min"
+    },
+    {
+      "id": "onset-perfund-max",
+      "value": 0.35,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.perfund.onset_max"
+    },
+    {
+      "id": "onset-smallest-min",
+      "value": 0.05,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.smallest.onset_min"
+    },
+    {
+      "id": "onset-smallest-max",
+      "value": 0.1,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.smallest.onset_max"
+    },
+    {
+      "id": "n-runs",
+      "value": 1000,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "n_runs"
+    },
+    {
+      "id": "star-largest-42",
+      "value": 0.95,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.largest.star_by_seed.42"
+    },
+    {
+      "id": "star-random-2026",
+      "value": 0.9,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.random.star_by_seed.2026"
+    },
+    {
+      "id": "star-perfund-123",
+      "value": 0.45,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.perfund.star_by_seed.123"
+    },
+    {
+      "id": "mu0-largest",
+      "value": 0.09,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.largest.mu0_mean"
+    },
+    {
+      "id": "mu1-largest",
+      "value": 0.29,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.largest.mu1_mean"
+    },
+    {
+      "id": "mu0-random",
+      "value": 0.09,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.random.mu0_mean"
+    },
+    {
+      "id": "mu1-random",
+      "value": 0.29,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.random.mu1_mean"
+    },
+    {
+      "id": "mu0-perfund",
+      "value": 0.09,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.perfund.mu0_mean"
+    },
+    {
+      "id": "mu1-perfund",
+      "value": 0.29,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.perfund.mu1_mean"
+    },
+    {
+      "id": "mu0-smallest",
+      "value": 0.09,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.smallest.mu0_mean"
+    },
+    {
+      "id": "mu1-smallest",
+      "value": 0.29,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.smallest.mu1_mean"
+    },
+    {
+      "id": "star-smallest-42",
+      "value": 0.0,
+      "source_path": "results/flag_order_sweep_n1000.json",
+      "source_key": "orders.smallest.star_by_seed.42"
+    }
+  ]
+}

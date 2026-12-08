@@ -2,6 +2,14 @@
 
 All notable changes to this companion repository are documented here.
 
+## [2.2-draft] (unreleased, 2026-12-08), paper v2.2 correction draft
+
+- Paper v2.2 draft (`dyb-2026k-circular-nw-risk-v2.2.md`, built from v2.1 by `PATCH_dyb-2026k-v2.2.md`, 37 OLD/NEW pairs). Not minted; v2.1 file untouched
+- Correction: v2.1 called the transition location invariant, λ* ≈ 0.95 a stable supervisory target, and proposed λ ≤ 0.30. Onset depends on the unstated self-funding assignment rule: 0.90-0.95 largest-first, 0.60 random, 0.30-0.35 whole-fund, 0.05-0.10 smallest-first (n_runs=1000, seeds 42/123/2026). Evidence: frozen v2 robustness check rows 12 and 15; `results/flag_order_sweep_n1000.json`
+- New §5.7 and Table 3; §7.3 rewritten (λ ≤ 0.30 withdrawn; ask is λ plus the share of protection from sellers with no independent funding line); new §8 limitation; all invariance statements qualified "under the default assignment rule"; λ* read as a jump between 0.95 and 1.0
+- `verify_flag_order.py`: `--n-runs`, `--seed`, `--out`, `--report-only` (defaults unchanged: n=80, seed 42). New gate `verify_sweep_n1000.py` (claim `v2.2-assignment-rule`); new `integrity-manifest-v2.2.json`; gate evidence in `results/v2.2/`
+- Brief draft updated to the n=1000 numbers; `integrity-manifest-brief.json` rebound to the sweep summary
+
 ## [2.1] — 2026-11-26 — paper v2.1
 
 - Paper v2.1 (`dyb-2026k-circular-nw-risk-v2.1.md` / `.pdf`): empirical refresh only. No simulation re-run; λ_onset, λ*, density and δ results unchanged

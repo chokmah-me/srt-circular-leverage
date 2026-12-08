@@ -1,0 +1,7 @@
+circular-networks-SRT-networks — fail (I1 fail unbound 1; I3 pass (2 resolved, 0 unresolved))
+  [fail] I1 unbound_result_claim: 1 unbound (other=1)
+  [limited] I4 named_artifacts_present: named files exist: ['verify_flag_order.py']; auditor still judges algorithm class
+  [warn] I5 overclaim_lexicon: flagged phrasing (not a fail): ['First', 'first']
+evidence: results/integrity_audit.json
+brief: results/integrity_brief.md
+citations_seen=12
